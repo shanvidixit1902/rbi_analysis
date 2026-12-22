@@ -1,7 +1,7 @@
 # Decoding India's Payments Banking Landscape
 ### A Data-Driven Analysis of India's Financial Landscape via Payments Banks (2017–2026)
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Python-Data%20Analysis-blue?logo=python" />
   <img src="https://img.shields.io/badge/Pandas-Data%20Manipulation-150458?logo=pandas" />
   <img src="https://img.shields.io/badge/Plotly-Visualization-3F4F75?logo=plotly" />
